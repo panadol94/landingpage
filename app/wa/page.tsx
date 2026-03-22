@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 
-const WA_LINK = 'https://chat.whatsapp.com/Fs2uM7wePNI9WsG6I07UZI?mode=hq2tcla'
+const WA_LINK = 'https://chat.whatsapp.com/BaT1bAuntOe1Z5jMiLhF9L?mode=gi_t'
 
 export default function WhatsAppRedirectPage() {
   const [copied, setCopied] = useState(false)
