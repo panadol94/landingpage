@@ -48,8 +48,8 @@ export default function Testimonials() {
                     <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
                         Apa Kata Member Kami
                     </h2>
-                    <p className="text-xl text-gray-400">
-                        Sertai ribuan members yang berpuas hati
+                    <p className="text-xl text-gray-300">
+                        Testimoni di bawah belum disahkan secara bebas.
                     </p>
                 </motion.div>
 
@@ -86,8 +86,8 @@ export default function Testimonials() {
                                     <div className="text-sm text-gray-400">{testimonial.role}</div>
                                 </div>
                                 <div className="ml-auto">
-                                    <div className="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-xs font-semibold">
-                                        ✓ Verified
+                                    <div className="bg-slate-700 text-gray-200 px-3 py-1 rounded-full text-xs font-semibold">
+                                        Belum disahkan
                                     </div>
                                 </div>
                             </div>

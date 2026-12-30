@@ -101,23 +101,23 @@ export default function HomePage() {
 
                 {/* Legal Links */}
                 <div className="flex flex-wrap justify-center gap-6 text-sm">
-                  <a href="/terms" className="text-gray-500 hover:text-cyan-400 transition-colors">
+                  <a href="/terms" className="inline-flex min-h-11 items-center px-2 text-gray-300 hover:text-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400 transition-colors">
                     Terms of Service
                   </a>
                   <span className="text-gray-700">•</span>
-                  <a href="/privacy" className="text-gray-500 hover:text-cyan-400 transition-colors">
+                  <a href="/privacy" className="inline-flex min-h-11 items-center px-2 text-gray-300 hover:text-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400 transition-colors">
                     Privacy Policy
                   </a>
                   <span className="text-gray-700">•</span>
-                  <a href="/disclaimer" className="text-gray-500 hover:text-cyan-400 transition-colors">
+                  <a href="/disclaimer" className="inline-flex min-h-11 items-center px-2 text-gray-300 hover:text-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400 transition-colors">
                     Educational Disclaimer
                   </a>
                   <span className="text-gray-700">•</span>
-                  <a href="/responsible-gaming" className="text-gray-500 hover:text-cyan-400 transition-colors">
+                  <a href="/responsible-gaming" className="inline-flex min-h-11 items-center px-2 text-gray-300 hover:text-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400 transition-colors">
                     Responsible Gaming
                   </a>
                   <span className="text-gray-700">•</span>
-                  <a href="/admin" className="text-gray-500 hover:text-cyan-400 transition-colors">
+                  <a href="/admin" className="inline-flex min-h-11 items-center px-2 text-gray-300 hover:text-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400 transition-colors">
                     Admin
                   </a>
                 </div>

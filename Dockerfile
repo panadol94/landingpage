@@ -53,4 +53,5 @@ EXPOSE 3000
 ENV PORT=3000
 ENV HOSTNAME="0.0.0.0"
 
-CMD ["./entrypoint.sh"]
+# Preserve the effective live startup: UI deploys must not run db push or seeds.
+CMD ["node", "server.js"]

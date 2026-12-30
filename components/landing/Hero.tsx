@@ -144,12 +144,14 @@ export default function Hero({
                     </MagneticButton>
 
                     <motion.button
+                        type="button"
+                        onClick={() => document.getElementById("published-stats")?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" })}
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
                         className="px-8 py-4 bg-white/5 hover:bg-white/10 backdrop-blur-sm border border-white/10 hover:border-white/20 text-white font-semibold rounded-xl transition-all flex items-center gap-2"
                     >
                         <TrendingUp className="w-5 h-5" />
-                        See Live Stats
+                        See Published Figures
                     </motion.button>
                 </motion.div>
 
@@ -169,6 +171,8 @@ export default function Hero({
                         <span className="text-gray-300 ml-2">{rating} from 2,341 reviews</span>
                     </div>
                 </motion.div>
+
+                <p className="mt-3 text-sm text-gray-300">Angka paparan bukan data live; sumber dan tarikh belum disahkan.</p>
 
                 {/* Trust badges */}
                 <motion.div

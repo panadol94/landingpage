@@ -13,7 +13,7 @@ interface StatsBarProps {
 }
 
 export default function StatsBar({
-    buttonText = "See Live Stats",
+    buttonText = "See Published Figures",
     buttonUrl = "#",
     buttonEnabled = false
 }: StatsBarProps) {
@@ -28,7 +28,7 @@ export default function StatsBar({
             value: 5234,
             suffix: "+",
             label: "Active Members",
-            subtext: "Growing Daily",
+            subtext: "Sumber belum disahkan",
             color: "cyan"
         },
         {
@@ -36,7 +36,7 @@ export default function StatsBar({
             value: 98.5,
             suffix: "%",
             label: "Member Satisfaction",
-            subtext: "Verified Reviews",
+            subtext: "Belum disahkan",
             color: "green"
         },
         {
@@ -44,7 +44,7 @@ export default function StatsBar({
             value: 12.5,
             suffix: "k+",
             label: "Analyses Performed",
-            subtext: "This Month",
+            subtext: "Tempoh belum dinyatakan",
             color: "yellow"
         },
         {
@@ -53,7 +53,7 @@ export default function StatsBar({
             suffix: "/5",
             decimals: 1,
             label: "User Rating",
-            subtext: "2,341 Reviews",
+            subtext: "2,341 ulasan · belum disahkan",
             color: "purple"
         }
     ]
@@ -73,8 +73,10 @@ export default function StatsBar({
     }
 
     return (
-        <section className="py-16 md:py-20">
+        <section id="published-stats" aria-labelledby="published-stats-title" className="py-16 md:py-20">
             <div className="max-w-7xl mx-auto px-4">
+                <h2 id="published-stats-title" className="text-2xl font-bold text-white mb-3">Angka paparan</h2>
+                <p className="text-gray-300 mb-6">Angka ini ditetapkan dalam halaman, bukan feed live. Sumber, tempoh pengiraan dan pengesahan belum tersedia.</p>
                 <motion.div
                     ref={ref}
                     initial={{ opacity: 0, y: 20 }}
@@ -136,7 +138,7 @@ export default function StatsBar({
                                     <div className="text-lg font-semibold text-white mb-1">
                                         {stat.label}
                                     </div>
-                                    <div className="text-sm text-gray-400">
+                                    <div className="text-sm text-gray-300">
                                         {stat.subtext}
                                     </div>
                                 </div>
