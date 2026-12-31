@@ -17,7 +17,7 @@ interface ThemeData {
     } | null
 }
 
-export default function ThemeProvider({ children }: { children: React.ReactNode }) {
+export default function ThemeProvider({ children, fallback }: { children: React.ReactNode, fallback?: React.ReactNode }) {
     const [themeLoaded, setThemeLoaded] = useState(false)
 
     const applyTheme = useCallback((themeData: ThemeData) => {
@@ -84,6 +84,7 @@ export default function ThemeProvider({ children }: { children: React.ReactNode 
 
     // Show loading state briefly to prevent flash of unstyled content
     if (!themeLoaded) {
+        if (fallback) return <>{fallback}</>
         return (
             <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 flex items-center justify-center">
                 <div className="text-white text-xl">Loading...</div>
