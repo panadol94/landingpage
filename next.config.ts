@@ -2,6 +2,11 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: 'standalone', // Required for Docker builds
+  async headers() {
+    return ['/admin/:path*', '/wa'].map(source => ({
+      source, headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }]
+    }))
+  },
   images: {
     domains: ['localhost', 'masuk10.com', 'www.masuk10.com'], // Added production domains
     formats: ['image/avif', 'image/webp'],

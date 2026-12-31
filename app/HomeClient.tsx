@@ -13,7 +13,7 @@ interface ContentData {
   footer: Record<string, string>
 }
 
-export default function HomeClient({ children }: { children: React.ReactNode }) {
+export default function HomeClient({ children, guide }: { children: React.ReactNode, guide: React.ReactNode }) {
   const [content, setContent] = useState<ContentData | null>(null)
   const [loading, setLoading] = useState(true)
 
@@ -72,13 +72,9 @@ export default function HomeClient({ children }: { children: React.ReactNode }) 
 
           <div className="container mx-auto px-4 py-12">
             <div className="max-w-4xl mx-auto space-y-8">
-              <section aria-labelledby="stat-guide" className="text-gray-300 leading-relaxed space-y-3">
-                <h2 id="stat-guide" className="text-xl font-bold text-white">Cara menilai statistik yang dikongsi dalam komuniti Masuk10</h2>
-                <p>Semak berapa banyak pusingan direkodkan dan tempoh yang diliputi. Satu tangkap layar biasanya hanya menunjukkan sebahagian daripada satu sesi. Bandingkan rekod yang menggunakan ukuran sama.</p>
-                <a className="inline-block py-2 text-cyan-300 underline" href="/panduan-statistik">Baca panduan statistik permainan dengan contoh kiraan</a>
-              </section>
+              {guide}
               {/* Educational Disclaimer */}
-              <div className="bg-gradient-to-br from-yellow-500/10 to-orange-500/10 border border-yellow-500/20 rounded-2xl p-6 backdrop-blur-sm">
+              <div id="disclaimer" className="bg-gradient-to-br from-yellow-500/10 to-orange-500/10 border border-yellow-500/20 rounded-2xl p-6 backdrop-blur-sm">
                 <div className="flex items-start gap-3">
                   <span className="text-2xl flex-shrink-0">⚠️</span>
                   <div>
@@ -98,24 +94,10 @@ export default function HomeClient({ children }: { children: React.ReactNode }) 
                   {footer.tagline || '© 2026 Masuk10. Professional Gaming Analytics & Education Platform.'}
                 </p>
 
-                {/* Legal Links */}
                 <div className="flex flex-wrap justify-center gap-6 text-sm">
-                  <a href="/terms" className="inline-flex min-h-11 items-center px-2 text-gray-300 hover:text-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400 transition-colors">
-                    Terms of Service
-                  </a>
-                  <span className="text-gray-700">•</span>
-                  <a href="/privacy" className="inline-flex min-h-11 items-center px-2 text-gray-300 hover:text-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400 transition-colors">
-                    Privacy Policy
-                  </a>
-                  <span className="text-gray-700">•</span>
-                  <a href="/disclaimer" className="inline-flex min-h-11 items-center px-2 text-gray-300 hover:text-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400 transition-colors">
-                    Educational Disclaimer
-                  </a>
-                  <span className="text-gray-700">•</span>
-                  <a href="/responsible-gaming" className="inline-flex min-h-11 items-center px-2 text-gray-300 hover:text-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400 transition-colors">
-                    Responsible Gaming
-                  </a>
-                  <span className="text-gray-700">•</span>
+                  <a className="inline-flex min-h-11 items-center px-2 text-gray-300 hover:text-cyan-400" href="/panduan-statistik">Panduan statistik</a>
+                  <a className="inline-flex min-h-11 items-center px-2 text-gray-300 hover:text-cyan-400" href="/panduan-statistik/kira-kekerapan">Kalkulator kekerapan</a>
+                  <a className="inline-flex min-h-11 items-center px-2 text-gray-300 hover:text-cyan-400" href="#disclaimer">Educational Disclaimer</a>
                   <a href="/admin" className="inline-flex min-h-11 items-center px-2 text-gray-300 hover:text-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400 transition-colors">
                     Admin
                   </a>

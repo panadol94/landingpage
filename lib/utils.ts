@@ -43,7 +43,7 @@ export function isValidShortlinkCode(code: string): boolean {
 export const RESERVED_ROUTES = [
     'admin', 'api', 'login', 'logout', 'dashboard',
     '_next', 'static', 'public', 'about', 'contact',
-    'terms', 'privacy', 'help', 'settings', 'signup',
+    'terms', 'privacy', 'wa', 'panduan-statistik', 'help', 'settings', 'signup',
     'register', 'signin', 'profile', 'account'
 ]
 
